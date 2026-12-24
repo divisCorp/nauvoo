@@ -1,0 +1,234 @@
+{
+ "source": "raw/keepsakes_v2.jpg",
+ "icons": [
+  {
+   "index": 0,
+   "label": "river_brick",
+   "x": 0,
+   "y": 0,
+   "file32": "keepsakes/river_brick_32.png",
+   "content32": {
+    "x": 1,
+    "y": 2,
+    "w": 30,
+    "h": 28
+   },
+   "file64": "keepsakes/river_brick_64.png",
+   "content64": {
+    "x": 1,
+    "y": 3,
+    "w": 62,
+    "h": 57
+   }
+  },
+  {
+   "index": 1,
+   "label": "temple_sunstone_sketch",
+   "x": 32,
+   "y": 0,
+   "file32": "keepsakes/temple_sunstone_sketch_32.png",
+   "content32": {
+    "x": 1,
+    "y": 1,
+    "w": 30,
+    "h": 30
+   },
+   "file64": "keepsakes/temple_sunstone_sketch_64.png",
+   "content64": {
+    "x": 1,
+    "y": 1,
+    "w": 61,
+    "h": 62
+   }
+  },
+  {
+   "index": 2,
+   "label": "hymnbook",
+   "x": 64,
+   "y": 0,
+   "file32": "keepsakes/hymnbook_32.png",
+   "content32": {
+    "x": 4,
+    "y": 1,
+    "w": 24,
+    "h": 30
+   },
+   "file64": "keepsakes/hymnbook_64.png",
+   "content64": {
+    "x": 7,
+    "y": 1,
+    "w": 50,
+    "h": 62
+   }
+  },
+  {
+   "index": 3,
+   "label": "nell_doll",
+   "x": 96,
+   "y": 0,
+   "file32": "keepsakes/nell_doll_32.png",
+   "content32": {
+    "x": 5,
+    "y": 1,
+    "w": 21,
+    "h": 30
+   },
+   "file64": "keepsakes/nell_doll_64.png",
+   "content64": {
+    "x": 10,
+    "y": 1,
+    "w": 43,
+    "h": 62
+   }
+  },
+  {
+   "index": 4,
+   "label": "sugar_creek_mitten",
+   "x": 128,
+   "y": 0,
+   "file32": "keepsakes/sugar_creek_mitten_32.png",
+   "content32": {
+    "x": 5,
+    "y": 1,
+    "w": 22,
+    "h": 30
+   },
+   "file64": "keepsakes/sugar_creek_mitten_64.png",
+   "content64": {
+    "x": 9,
+    "y": 1,
+    "w": 45,
+    "h": 62
+   }
+  },
+  {
+   "index": 5,
+   "label": "frozen_river_ice_skate",
+   "x": 0,
+   "y": 32,
+   "file32": "keepsakes/frozen_river_ice_skate_32.png",
+   "content32": {
+    "x": 2,
+    "y": 1,
+    "w": 28,
+    "h": 30
+   },
+   "file64": "keepsakes/frozen_river_ice_skate_64.png",
+   "content64": {
+    "x": 3,
+    "y": 1,
+    "w": 57,
+    "h": 62
+   }
+  },
+  {
+   "index": 6,
+   "label": "winter_quarters_quilt",
+   "x": 32,
+   "y": 32,
+   "file32": "keepsakes/winter_quarters_quilt_32.png",
+   "content32": {
+    "x": 1,
+    "y": 3,
+    "w": 30,
+    "h": 25
+   },
+   "file64": "keepsakes/winter_quarters_quilt_64.png",
+   "content64": {
+    "x": 1,
+    "y": 6,
+    "w": 62,
+    "h": 52
+   }
+  },
+  {
+   "index": 7,
+   "label": "platte_fishing_hook",
+   "x": 64,
+   "y": 32,
+   "file32": "keepsakes/platte_fishing_hook_32.png",
+   "content32": {
+    "x": 7,
+    "y": 1,
+    "w": 18,
+    "h": 30
+   },
+   "file64": "keepsakes/platte_fishing_hook_64.png",
+   "content64": {
+    "x": 13,
+    "y": 1,
+    "w": 38,
+    "h": 62
+   }
+  },
+  {
+   "index": 8,
+   "label": "chimney_rock_wildflower",
+   "x": 96,
+   "y": 32,
+   "file32": "keepsakes/chimney_rock_wildflower_32.png",
+   "content32": {
+    "x": 4,
+    "y": 1,
+    "w": 24,
+    "h": 30
+   },
+   "file64": "keepsakes/chimney_rock_wildflower_64.png",
+   "content64": {
+    "x": 7,
+    "y": 1,
+    "w": 49,
+    "h": 62
+   }
+  },
+  {
+   "index": 9,
+   "label": "seagull_feather",
+   "x": 128,
+   "y": 32,
+   "file32": "keepsakes/seagull_feather_32.png",
+   "content32": {
+    "x": 6,
+    "y": 1,
+    "w": 19,
+    "h": 30
+   },
+   "file64": "keepsakes/seagull_feather_64.png",
+   "content64": {
+    "x": 12,
+    "y": 1,
+    "w": 40,
+    "h": 62
+   }
+  }
+ ],
+ "sheet32": {
+  "image": "keepsakes.png",
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "columns": 5,
+  "rows": 2,
+  "order": "row-major, index = row*5 + col"
+ },
+ "sheet64": {
+  "image": "keepsakes_64.png",
+  "frameWidth": 64,
+  "frameHeight": 64,
+  "columns": 5,
+  "rows": 2,
+  "order": "row-major, index = row*5 + col"
+ },
+ "labels": [
+  "river_brick",
+  "temple_sunstone_sketch",
+  "hymnbook",
+  "nell_doll",
+  "sugar_creek_mitten",
+  "frozen_river_ice_skate",
+  "winter_quarters_quilt",
+  "platte_fishing_hook",
+  "chimney_rock_wildflower",
+  "seagull_feather"
+ ],
+ "note": "10 keepsake icons, magenta keyed (border flood-fill key so the red brick stays solid), each fitted (aspect kept, centered) into its 32x32 / 64x64 cell, 48-color shared palette. Individual icons trimmed in props/keepsakes/."
+}

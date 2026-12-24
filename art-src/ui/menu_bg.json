@@ -1,0 +1,47 @@
+{
+ "menu_bg_portrait": {
+  "image": "menu_bg_portrait.png",
+  "size": [
+   390,
+   844
+  ],
+  "pixelSource": "menu_bg_portrait_pixel.png",
+  "pixelSize": [
+   195,
+   422
+  ],
+  "scale": 2,
+  "filter": "nearest",
+  "fullResSource": "menu_bg_portrait_full.png",
+  "contentArea": {
+   "note": "empty parchment interior, safe for menu text",
+   "x": 52,
+   "y": 80,
+   "w": 286,
+   "h": 690
+  },
+  "note": "9:16 source downscaled to 195x422 pixel base (slight vertical stretch to reach the 390x844 phone aspect), upscaled 2x nearest."
+ },
+ "menu_bg_landscape": {
+  "image": "menu_bg_landscape.png",
+  "size": [
+   1266,
+   711
+  ],
+  "pixelSource": "menu_bg_landscape_pixel.png",
+  "pixelSize": [
+   422,
+   237
+  ],
+  "scale": 3,
+  "filter": "nearest",
+  "fullResSource": "menu_bg_landscape_full.png",
+  "contentArea": {
+   "note": "empty parchment interior, safe for menu text",
+   "x": 90,
+   "y": 70,
+   "w": 1086,
+   "h": 570
+  }
+ }
+}
