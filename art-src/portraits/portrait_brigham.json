@@ -1,0 +1,9 @@
+{
+ "name": "brigham",
+ "image": "portrait_brigham.png",
+ "width": 128,
+ "height": 128,
+ "background": "transparent",
+ "source": "raw/portrait_brigham_v1.jpg",
+ "usage": "dialogue bust; place beside dialogue text"
+}

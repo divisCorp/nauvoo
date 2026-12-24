@@ -1,0 +1,9 @@
+{
+ "name": "npc_elder_woman",
+ "image": "portrait_npc_elder_woman.png",
+ "width": 108,
+ "height": 128,
+ "background": "transparent",
+ "source": "raw/portrait_npc_elder_woman_v1.jpg",
+ "usage": "dialogue bust; place beside dialogue text"
+}

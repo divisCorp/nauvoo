@@ -1,0 +1,69 @@
+{
+ "map": "map_salt_lake",
+ "image": "map_salt_lake.png",
+ "fullImage": "map_salt_lake_full.png",
+ "coordinateSpace": "pixels of the _full image (1280x720); halve all values for the 640x360 image",
+ "width": 1280,
+ "height": 720,
+ "default": "walkable",
+ "accuracy": "rough, hand-estimated from a 128px grid overlay; tune in game",
+ "blocked": [
+  {
+   "type": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 50,
+   "label": "Great Salt Lake / distant shore"
+  },
+  {
+   "type": "polygon",
+   "points": [
+    [
+     960,
+     20
+    ],
+    [
+     1280,
+     20
+    ],
+    [
+     1280,
+     720
+    ],
+    [
+     1130,
+     720
+    ],
+    [
+     1090,
+     560
+    ],
+    [
+     1030,
+     420
+    ],
+    [
+     990,
+     250
+    ],
+    [
+     950,
+     120
+    ]
+   ],
+   "label": "canyon cliffs (right)"
+  }
+ ],
+ "walkableNotes": "Valley floor, grass and small creeks are walkable (creeks treated as fordable). Canyon mouth is at the right edge around y~300-600.",
+ "exits": [
+  {
+   "edge": "right",
+   "x": 1270,
+   "y": 300,
+   "w": 10,
+   "h": 250,
+   "to": "Emigration Canyon / trail east"
+  }
+ ]
+}

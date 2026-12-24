@@ -1,0 +1,488 @@
+{
+ "source": "raw/props_legacy_dec13.jpg",
+ "scale": 0.3333333333333333,
+ "note": "Earlier Imagine generation (Dec 13) on magenta; keyed and downscaled 3x with box filter.",
+ "items": [
+  {
+   "file": "props_legacy_00.png",
+   "w": 145,
+   "h": 115,
+   "sourceBox": [
+    16,
+    11,
+    451,
+    355
+   ],
+   "label": "classical_building_small"
+  },
+  {
+   "file": "props_legacy_01.png",
+   "w": 44,
+   "h": 53,
+   "sourceBox": [
+    421,
+    64,
+    554,
+    223
+   ],
+   "label": "tree_green"
+  },
+  {
+   "file": "props_legacy_02.png",
+   "w": 39,
+   "h": 47,
+   "sourceBox": [
+    552,
+    22,
+    668,
+    163
+   ],
+   "label": "tree_green"
+  },
+  {
+   "file": "props_legacy_03.png",
+   "w": 45,
+   "h": 53,
+   "sourceBox": [
+    672,
+    25,
+    808,
+    184
+   ],
+   "label": "tree_green"
+  },
+  {
+   "file": "props_legacy_04.png",
+   "w": 64,
+   "h": 68,
+   "sourceBox": [
+    828,
+    24,
+    1021,
+    229
+   ],
+   "label": "tree_blossom"
+  },
+  {
+   "file": "props_legacy_05.png",
+   "w": 50,
+   "h": 61,
+   "sourceBox": [
+    988,
+    29,
+    1138,
+    211
+   ],
+   "label": "tree_blossom"
+  },
+  {
+   "file": "props_legacy_06.png",
+   "w": 48,
+   "h": 61,
+   "sourceBox": [
+    1119,
+    95,
+    1263,
+    277
+   ],
+   "label": "tree_blossom"
+  },
+  {
+   "file": "props_legacy_07.png",
+   "w": 33,
+   "h": 28,
+   "sourceBox": [
+    534,
+    224,
+    634,
+    307
+   ],
+   "label": "fence_picket_short"
+  },
+  {
+   "file": "props_legacy_08.png",
+   "w": 40,
+   "h": 27,
+   "sourceBox": [
+    583,
+    159,
+    702,
+    239
+   ],
+   "label": "bush"
+  },
+  {
+   "file": "props_legacy_09.png",
+   "w": 25,
+   "h": 22,
+   "sourceBox": [
+    656,
+    201,
+    731,
+    267
+   ],
+   "label": "bush"
+  },
+  {
+   "file": "props_legacy_10.png",
+   "w": 59,
+   "h": 39,
+   "sourceBox": [
+    729,
+    237,
+    905,
+    353
+   ],
+   "label": "fence_rail"
+  },
+  {
+   "file": "props_legacy_11.png",
+   "w": 33,
+   "h": 28,
+   "sourceBox": [
+    769,
+    167,
+    869,
+    251
+   ],
+   "label": "barrel_or_stump"
+  },
+  {
+   "file": "props_legacy_12.png",
+   "w": 30,
+   "h": 24,
+   "sourceBox": [
+    863,
+    213,
+    954,
+    286
+   ],
+   "label": "bush"
+  },
+  {
+   "file": "props_legacy_13.png",
+   "w": 69,
+   "h": 44,
+   "sourceBox": [
+    977,
+    225,
+    1184,
+    357
+   ],
+   "label": "stepping_stones"
+  },
+  {
+   "file": "props_legacy_14.png",
+   "w": 84,
+   "h": 54,
+   "sourceBox": [
+    30,
+    356,
+    281,
+    519
+   ],
+   "label": "rowboat"
+  },
+  {
+   "file": "props_legacy_15.png",
+   "w": 33,
+   "h": 25,
+   "sourceBox": [
+    358,
+    345,
+    457,
+    419
+   ],
+   "label": "flower_bush"
+  },
+  {
+   "file": "props_legacy_16.png",
+   "w": 45,
+   "h": 34,
+   "sourceBox": [
+    394,
+    286,
+    529,
+    389
+   ],
+   "label": "fence_picket"
+  },
+  {
+   "file": "props_legacy_17.png",
+   "w": 42,
+   "h": 32,
+   "sourceBox": [
+    475,
+    256,
+    602,
+    353
+   ],
+   "label": "fence_picket"
+  },
+  {
+   "file": "props_legacy_18.png",
+   "w": 40,
+   "h": 32,
+   "sourceBox": [
+    609,
+    355,
+    730,
+    450
+   ],
+   "label": "fence_picket"
+  },
+  {
+   "file": "props_legacy_19.png",
+   "w": 56,
+   "h": 37,
+   "sourceBox": [
+    648,
+    285,
+    815,
+    397
+   ],
+   "label": "wooden_cart_or_bench"
+  },
+  {
+   "file": "props_legacy_20.png",
+   "w": 38,
+   "h": 33,
+   "sourceBox": [
+    831,
+    359,
+    945,
+    457
+   ],
+   "label": "barrels"
+  },
+  {
+   "file": "props_legacy_21.png",
+   "w": 63,
+   "h": 42,
+   "sourceBox": [
+    932,
+    300,
+    1121,
+    425
+   ],
+   "label": "fence_rail"
+  },
+  {
+   "file": "props_legacy_22.png",
+   "w": 46,
+   "h": 55,
+   "sourceBox": [
+    1123,
+    351,
+    1262,
+    515
+   ],
+   "label": "tree_blossom"
+  },
+  {
+   "file": "props_legacy_23.png",
+   "w": 42,
+   "h": 31,
+   "sourceBox": [
+    284,
+    467,
+    409,
+    561
+   ],
+   "label": "crate"
+  },
+  {
+   "file": "props_legacy_24.png",
+   "w": 22,
+   "h": 19,
+   "sourceBox": [
+    329,
+    387,
+    395,
+    444
+   ],
+   "label": "crate_small"
+  },
+  {
+   "file": "props_legacy_25.png",
+   "w": 32,
+   "h": 26,
+   "sourceBox": [
+    392,
+    434,
+    489,
+    511
+   ],
+   "label": "hay_bale"
+  },
+  {
+   "file": "props_legacy_26.png",
+   "w": 33,
+   "h": 26,
+   "sourceBox": [
+    462,
+    401,
+    560,
+    479
+   ],
+   "label": "hay_bale"
+  },
+  {
+   "file": "props_legacy_27.png",
+   "w": 32,
+   "h": 27,
+   "sourceBox": [
+    530,
+    466,
+    626,
+    547
+   ],
+   "label": "crate"
+  },
+  {
+   "file": "props_legacy_28.png",
+   "w": 42,
+   "h": 32,
+   "sourceBox": [
+    560,
+    387,
+    685,
+    483
+   ],
+   "label": "fence_picket_short"
+  },
+  {
+   "file": "props_legacy_29.png",
+   "w": 134,
+   "h": 83,
+   "sourceBox": [
+    630,
+    446,
+    1031,
+    694
+   ],
+   "label": "garden_plot_fenced"
+  },
+  {
+   "file": "props_legacy_30.png",
+   "w": 22,
+   "h": 35,
+   "sourceBox": [
+    950,
+    393,
+    1015,
+    499
+   ],
+   "label": "post_small"
+  },
+  {
+   "file": "props_legacy_31.png",
+   "w": 23,
+   "h": 19,
+   "sourceBox": [
+    1015,
+    429,
+    1083,
+    486
+   ],
+   "label": "post_small"
+  },
+  {
+   "file": "props_legacy_32.png",
+   "w": 39,
+   "h": 49,
+   "sourceBox": [
+    24,
+    537,
+    142,
+    684
+   ],
+   "label": "well"
+  },
+  {
+   "file": "props_legacy_33.png",
+   "w": 21,
+   "h": 50,
+   "sourceBox": [
+    160,
+    531,
+    223,
+    680
+   ],
+   "label": "lamp_post"
+  },
+  {
+   "file": "props_legacy_34.png",
+   "w": 25,
+   "h": 55,
+   "sourceBox": [
+    226,
+    516,
+    301,
+    680
+   ],
+   "label": "lamp_post"
+  },
+  {
+   "file": "props_legacy_35.png",
+   "w": 39,
+   "h": 34,
+   "sourceBox": [
+    308,
+    586,
+    426,
+    689
+   ],
+   "label": "stone_pile"
+  },
+  {
+   "file": "props_legacy_36.png",
+   "w": 19,
+   "h": 53,
+   "sourceBox": [
+    440,
+    524,
+    497,
+    682
+   ],
+   "label": "lamp_post"
+  },
+  {
+   "file": "props_legacy_37.png",
+   "w": 46,
+   "h": 36,
+   "sourceBox": [
+    525,
+    588,
+    663,
+    697
+   ],
+   "label": "wooden_cart"
+  },
+  {
+   "file": "props_legacy_38.png",
+   "w": 80,
+   "h": 72,
+   "sourceBox": [
+    1024,
+    482,
+    1265,
+    699
+   ],
+   "label": "trees_blossom_cluster"
+  },
+  {
+   "file": "props_legacy_39.png",
+   "w": 23,
+   "h": 19,
+   "sourceBox": [
+    954,
+    639,
+    1024,
+    695
+   ],
+   "label": "bush_small"
+  }
+ ],
+ "labelNote": "Labels assigned by visual inspection of the extracted cut-outs; side-view only, not animation frames."
+}

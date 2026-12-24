@@ -1,0 +1,227 @@
+{
+ "map": "map_nauvoo_b",
+ "image": "map_nauvoo_b.png",
+ "fullImage": "map_nauvoo_b_full.png",
+ "coordinateSpace": "pixels of the _full image (1280x720); halve all values for the 640x360 image",
+ "width": 1280,
+ "height": 720,
+ "default": "walkable",
+ "accuracy": "rough, hand-estimated from a 128px grid overlay; tune in game",
+ "blocked": [
+  {
+   "type": "rect",
+   "x": 530,
+   "y": 20,
+   "w": 215,
+   "h": 235,
+   "label": "Nauvoo temple"
+  },
+  {
+   "type": "polygon",
+   "points": [
+    [
+     300,
+     150
+    ],
+    [
+     530,
+     120
+    ],
+    [
+     530,
+     255
+    ],
+    [
+     470,
+     300
+    ],
+    [
+     300,
+     290
+    ]
+   ],
+   "label": "terraced stone walls (left)"
+  },
+  {
+   "type": "polygon",
+   "points": [
+    [
+     745,
+     120
+    ],
+    [
+     905,
+     140
+    ],
+    [
+     905,
+     290
+    ],
+    [
+     780,
+     300
+    ],
+    [
+     745,
+     255
+    ]
+   ],
+   "label": "terraced stone walls (right)"
+  },
+  {
+   "type": "rect",
+   "x": 0,
+   "y": 320,
+   "w": 105,
+   "h": 180,
+   "label": "house"
+  },
+  {
+   "type": "rect",
+   "x": 150,
+   "y": 320,
+   "w": 105,
+   "h": 180,
+   "label": "house"
+  },
+  {
+   "type": "rect",
+   "x": 290,
+   "y": 320,
+   "w": 105,
+   "h": 180,
+   "label": "house"
+  },
+  {
+   "type": "rect",
+   "x": 440,
+   "y": 320,
+   "w": 105,
+   "h": 180,
+   "label": "house"
+  },
+  {
+   "type": "rect",
+   "x": 735,
+   "y": 320,
+   "w": 105,
+   "h": 180,
+   "label": "house"
+  },
+  {
+   "type": "rect",
+   "x": 875,
+   "y": 320,
+   "w": 105,
+   "h": 180,
+   "label": "house"
+  },
+  {
+   "type": "rect",
+   "x": 1015,
+   "y": 320,
+   "w": 105,
+   "h": 180,
+   "label": "house"
+  },
+  {
+   "type": "rect",
+   "x": 1165,
+   "y": 320,
+   "w": 105,
+   "h": 180,
+   "label": "house"
+  },
+  {
+   "type": "rect",
+   "x": 30,
+   "y": 600,
+   "w": 110,
+   "h": 120,
+   "label": "house (bottom row, partial)"
+  },
+  {
+   "type": "rect",
+   "x": 290,
+   "y": 600,
+   "w": 110,
+   "h": 120,
+   "label": "house (bottom row, partial)"
+  },
+  {
+   "type": "rect",
+   "x": 420,
+   "y": 600,
+   "w": 110,
+   "h": 120,
+   "label": "house (bottom row, partial)"
+  },
+  {
+   "type": "rect",
+   "x": 760,
+   "y": 600,
+   "w": 110,
+   "h": 120,
+   "label": "house (bottom row, partial)"
+  },
+  {
+   "type": "rect",
+   "x": 880,
+   "y": 600,
+   "w": 110,
+   "h": 120,
+   "label": "house (bottom row, partial)"
+  },
+  {
+   "type": "rect",
+   "x": 1000,
+   "y": 600,
+   "w": 110,
+   "h": 120,
+   "label": "house (bottom row, partial)"
+  },
+  {
+   "type": "rect",
+   "x": 1160,
+   "y": 600,
+   "w": 110,
+   "h": 120,
+   "label": "house (bottom row, partial)"
+  },
+  {
+   "type": "rect",
+   "x": 185,
+   "y": 600,
+   "w": 100,
+   "h": 120,
+   "label": "large tree"
+  }
+ ],
+ "walkableNotes": "Temple stairs x~605-675, y~255-330 lead to the temple door (treat as interact point). Dirt road x~605-675 runs from the stairs to the bottom. Street y~500-600 across the map.",
+ "exits": [
+  {
+   "edge": "bottom",
+   "x": 605,
+   "y": 710,
+   "w": 70,
+   "h": 10,
+   "to": "map_nauvoo_a (top of road)"
+  },
+  {
+   "edge": "left",
+   "x": 0,
+   "y": 500,
+   "w": 10,
+   "h": 100,
+   "to": "map_nauvoo_c"
+  },
+  {
+   "edge": "right",
+   "x": 1270,
+   "y": 500,
+   "w": 10,
+   "h": 100,
+   "to": "map_nauvoo_c"
+  }
+ ]
+}

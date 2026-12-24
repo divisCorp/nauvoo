@@ -1,0 +1,181 @@
+{
+ "map": "map_winter_quarters",
+ "image": "map_winter_quarters.png",
+ "fullImage": "map_winter_quarters_full.png",
+ "coordinateSpace": "pixels of the _full image (1280x720); halve all values for the 640x360 image",
+ "width": 1280,
+ "height": 720,
+ "default": "walkable",
+ "accuracy": "rough, hand-estimated from a 128px grid overlay; tune in game",
+ "blocked": [
+  {
+   "type": "rect",
+   "x": 400,
+   "y": 80,
+   "w": 120,
+   "h": 90,
+   "label": "cabin"
+  },
+  {
+   "type": "rect",
+   "x": 620,
+   "y": 70,
+   "w": 130,
+   "h": 90,
+   "label": "cabin"
+  },
+  {
+   "type": "rect",
+   "x": 240,
+   "y": 110,
+   "w": 150,
+   "h": 130,
+   "label": "log cabin"
+  },
+  {
+   "type": "rect",
+   "x": 660,
+   "y": 120,
+   "w": 130,
+   "h": 110,
+   "label": "cabin"
+  },
+  {
+   "type": "rect",
+   "x": 950,
+   "y": 130,
+   "w": 110,
+   "h": 110,
+   "label": "sod dugout"
+  },
+  {
+   "type": "rect",
+   "x": 1040,
+   "y": 150,
+   "w": 120,
+   "h": 120,
+   "label": "sod dugout"
+  },
+  {
+   "type": "rect",
+   "x": 130,
+   "y": 200,
+   "w": 170,
+   "h": 120,
+   "label": "log cabin"
+  },
+  {
+   "type": "rect",
+   "x": 470,
+   "y": 170,
+   "w": 220,
+   "h": 180,
+   "label": "council house (large log building)"
+  },
+  {
+   "type": "rect",
+   "x": 1140,
+   "y": 200,
+   "w": 120,
+   "h": 110,
+   "label": "sod dugout"
+  },
+  {
+   "type": "rect",
+   "x": 260,
+   "y": 280,
+   "w": 130,
+   "h": 110,
+   "label": "cabin"
+  },
+  {
+   "type": "rect",
+   "x": 690,
+   "y": 290,
+   "w": 160,
+   "h": 110,
+   "label": "log cabin"
+  },
+  {
+   "type": "rect",
+   "x": 40,
+   "y": 360,
+   "w": 180,
+   "h": 110,
+   "label": "log cabin"
+  },
+  {
+   "type": "rect",
+   "x": 270,
+   "y": 360,
+   "w": 140,
+   "h": 110,
+   "label": "cabin"
+  },
+  {
+   "type": "rect",
+   "x": 560,
+   "y": 360,
+   "w": 150,
+   "h": 110,
+   "label": "cabin"
+  },
+  {
+   "type": "rect",
+   "x": 790,
+   "y": 350,
+   "w": 180,
+   "h": 110,
+   "label": "log cabin"
+  },
+  {
+   "type": "polygon",
+   "points": [
+    [
+     0,
+     535
+    ],
+    [
+     1280,
+     525
+    ],
+    [
+     1280,
+     720
+    ],
+    [
+     0,
+     720
+    ]
+   ],
+   "label": "Missouri River with ice floes"
+  },
+  {
+   "type": "rect",
+   "x": 1000,
+   "y": 0,
+   "w": 280,
+   "h": 60,
+   "label": "pine woods"
+  }
+ ],
+ "walkableNotes": "Dirt lanes wind between cabins; main lane along y~480-525 above the river bank.",
+ "exits": [
+  {
+   "edge": "left",
+   "x": 0,
+   "y": 480,
+   "w": 10,
+   "h": 50,
+   "to": "trail"
+  },
+  {
+   "edge": "right",
+   "x": 1270,
+   "y": 470,
+   "w": 10,
+   "h": 50,
+   "to": "trail west"
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "source": "raw/props_v2.jpg",
+ "scale": 0.3333333333333333,
+ "items": [
+  {
+   "file": "props_00.png",
+   "w": 37,
+   "h": 52,
+   "sourceBox": [
+    54,
+    96,
+    165,
+    252
+   ],
+   "label": "barrel"
+  },
+  {
+   "file": "props_01.png",
+   "w": 36,
+   "h": 50,
+   "sourceBox": [
+    194,
+    102,
+    301,
+    251
+   ],
+   "label": "barrel"
+  },
+  {
+   "file": "props_02.png",
+   "w": 35,
+   "h": 48,
+   "sourceBox": [
+    328,
+    109,
+    434,
+    253
+   ],
+   "label": "barrel"
+  },
+  {
+   "file": "props_03.png",
+   "w": 34,
+   "h": 36,
+   "sourceBox": [
+    464,
+    142,
+    565,
+    251
+   ],
+   "label": "crate_small"
+  },
+  {
+   "file": "props_04.png",
+   "w": 36,
+   "h": 38,
+   "sourceBox": [
+    573,
+    141,
+    681,
+    255
+   ],
+   "label": "crate_small"
+  },
+  {
+   "file": "props_05.png",
+   "w": 42,
+   "h": 45,
+   "sourceBox": [
+    695,
+    112,
+    822,
+    248
+   ],
+   "label": "crate"
+  },
+  {
+   "file": "props_06.png",
+   "w": 42,
+   "h": 43,
+   "sourceBox": [
+    847,
+    131,
+    973,
+    260
+   ],
+   "label": "crate"
+  },
+  {
+   "file": "props_07.png",
+   "w": 57,
+   "h": 31,
+   "sourceBox": [
+    39,
+    299,
+    211,
+    393
+   ],
+   "label": "picket_fence"
+  },
+  {
+   "file": "props_08.png",
+   "w": 53,
+   "h": 59,
+   "sourceBox": [
+    42,
+    443,
+    202,
+    621
+   ],
+   "label": "campfire_1"
+  },
+  {
+   "file": "props_09.png",
+   "w": 50,
+   "h": 58,
+   "sourceBox": [
+    225,
+    447,
+    374,
+    620
+   ],
+   "label": "campfire_2"
+  },
+  {
+   "file": "props_10.png",
+   "w": 50,
+   "h": 30,
+   "sourceBox": [
+    237,
+    306,
+    387,
+    397
+   ],
+   "label": "picket_fence"
+  },
+  {
+   "file": "props_11.png",
+   "w": 82,
+   "h": 34,
+   "sourceBox": [
+    429,
+    300,
+    674,
+    401
+   ],
+   "label": "split_rail_fence"
+  },
+  {
+   "file": "props_12.png",
+   "w": 92,
+   "h": 35,
+   "sourceBox": [
+    704,
+    302,
+    979,
+    407
+   ],
+   "label": "split_rail_fence"
+  },
+  {
+   "file": "props_13.png",
+   "w": 47,
+   "h": 55,
+   "sourceBox": [
+    395,
+    455,
+    536,
+    620
+   ],
+   "label": "campfire_3"
+  },
+  {
+   "file": "props_14.png",
+   "w": 46,
+   "h": 57,
+   "sourceBox": [
+    554,
+    452,
+    693,
+    623
+   ],
+   "label": "campfire_4"
+  },
+  {
+   "file": "props_15.png",
+   "w": 54,
+   "h": 46,
+   "sourceBox": [
+    706,
+    483,
+    868,
+    622
+   ],
+   "label": "wood_pile"
+  },
+  {
+   "file": "props_16.png",
+   "w": 36,
+   "h": 46,
+   "sourceBox": [
+    876,
+    483,
+    984,
+    621
+   ],
+   "label": "water_bucket"
+  },
+  {
+   "file": "props_17.png",
+   "w": 99,
+   "h": 79,
+   "sourceBox": [
+    39,
+    694,
+    336,
+    931
+   ],
+   "label": "quilt"
+  },
+  {
+   "file": "props_18.png",
+   "w": 61,
+   "h": 65,
+   "sourceBox": [
+    360,
+    705,
+    544,
+    899
+   ],
+   "label": "wagon_wheel"
+  },
+  {
+   "file": "props_19.png",
+   "w": 55,
+   "h": 65,
+   "sourceBox": [
+    589,
+    720,
+    753,
+    914
+   ],
+   "label": "hymn_book"
+  },
+  {
+   "file": "props_20.png",
+   "w": 32,
+   "h": 108,
+   "sourceBox": [
+    815,
+    632,
+    911,
+    955
+   ],
+   "label": "lamp_post"
+  }
+ ],
+ "animations": {
+  "campfire": [
+   "props_08.png",
+   "props_09.png",
+   "props_13.png",
+   "props_14.png"
+  ]
+ },
+ "note": "New Imagine props sheet (1:1, magenta keyed, downscaled 3x, 48-color shared palette). Campfire animation frames are in animations.campfire."
+}

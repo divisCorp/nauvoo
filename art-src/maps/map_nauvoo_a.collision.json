@@ -1,0 +1,205 @@
+{
+ "map": "map_nauvoo_a",
+ "image": "map_nauvoo_a.png",
+ "fullImage": "map_nauvoo_a_full.png",
+ "coordinateSpace": "pixels of the _full image (1280x720); halve all values for the 640x360 image",
+ "width": 1280,
+ "height": 720,
+ "default": "walkable",
+ "accuracy": "rough, hand-estimated from a 128px grid overlay; tune in game",
+ "blocked": [
+  {
+   "type": "rect",
+   "x": 0,
+   "y": 60,
+   "w": 112,
+   "h": 200,
+   "label": "house (top row)"
+  },
+  {
+   "type": "rect",
+   "x": 188,
+   "y": 60,
+   "w": 112,
+   "h": 200,
+   "label": "house (top row)"
+  },
+  {
+   "type": "rect",
+   "x": 322,
+   "y": 60,
+   "w": 112,
+   "h": 200,
+   "label": "house (top row)"
+  },
+  {
+   "type": "rect",
+   "x": 462,
+   "y": 60,
+   "w": 112,
+   "h": 200,
+   "label": "house (top row)"
+  },
+  {
+   "type": "rect",
+   "x": 700,
+   "y": 60,
+   "w": 112,
+   "h": 200,
+   "label": "house (top row)"
+  },
+  {
+   "type": "rect",
+   "x": 878,
+   "y": 60,
+   "w": 112,
+   "h": 200,
+   "label": "house (top row)"
+  },
+  {
+   "type": "rect",
+   "x": 1016,
+   "y": 60,
+   "w": 112,
+   "h": 200,
+   "label": "house (top row)"
+  },
+  {
+   "type": "rect",
+   "x": 1156,
+   "y": 60,
+   "w": 112,
+   "h": 200,
+   "label": "house (top row)"
+  },
+  {
+   "type": "rect",
+   "x": 30,
+   "y": 300,
+   "w": 112,
+   "h": 212,
+   "label": "house (lower row)"
+  },
+  {
+   "type": "rect",
+   "x": 316,
+   "y": 300,
+   "w": 112,
+   "h": 212,
+   "label": "house (lower row)"
+  },
+  {
+   "type": "rect",
+   "x": 446,
+   "y": 300,
+   "w": 112,
+   "h": 212,
+   "label": "house (lower row)"
+  },
+  {
+   "type": "rect",
+   "x": 724,
+   "y": 300,
+   "w": 112,
+   "h": 212,
+   "label": "house (lower row)"
+  },
+  {
+   "type": "rect",
+   "x": 862,
+   "y": 300,
+   "w": 112,
+   "h": 212,
+   "label": "house (lower row)"
+  },
+  {
+   "type": "rect",
+   "x": 990,
+   "y": 300,
+   "w": 112,
+   "h": 212,
+   "label": "house (lower row)"
+  },
+  {
+   "type": "rect",
+   "x": 1156,
+   "y": 300,
+   "w": 112,
+   "h": 212,
+   "label": "house (lower row)"
+  },
+  {
+   "type": "rect",
+   "x": 190,
+   "y": 300,
+   "w": 130,
+   "h": 200,
+   "label": "large tree"
+  },
+  {
+   "type": "polygon",
+   "points": [
+    [
+     0,
+     520
+    ],
+    [
+     505,
+     520
+    ],
+    [
+     505,
+     662
+    ],
+    [
+     688,
+     662
+    ],
+    [
+     688,
+     525
+    ],
+    [
+     1280,
+     530
+    ],
+    [
+     1280,
+     720
+    ],
+    [
+     0,
+     720
+    ]
+   ],
+   "label": "Mississippi River and rocky bank"
+  },
+  {
+   "type": "rect",
+   "x": 560,
+   "y": 0,
+   "w": 160,
+   "h": 60,
+   "label": "tree line at top"
+  }
+ ],
+ "walkableNotes": "Horizontal dirt street y~255-300 across the map; vertical road x~585-690 from the top down to the dock; the dock (x~508-688, y~540-660) is walkable.",
+ "exits": [
+  {
+   "edge": "top",
+   "x": 585,
+   "y": 0,
+   "w": 105,
+   "h": 10,
+   "to": "map_nauvoo_b (bottom of temple road)"
+  },
+  {
+   "edge": "bottom",
+   "x": 560,
+   "y": 700,
+   "w": 120,
+   "h": 20,
+   "to": "river / boat (optional)"
+  }
+ ]
+}

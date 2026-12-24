@@ -1,0 +1,104 @@
+{
+ "source": "raw/buildings_legacy_dec13.jpg",
+ "scale": 0.3333333333333333,
+ "note": "Earlier Imagine generation (Dec 13) on magenta; keyed and downscaled 3x with box filter.",
+ "items": [
+  {
+   "file": "buildings_legacy_00.png",
+   "w": 76,
+   "h": 89,
+   "sourceBox": [
+    64,
+    44,
+    292,
+    312
+   ],
+   "label": "brick_house_tall"
+  },
+  {
+   "file": "buildings_legacy_01.png",
+   "w": 94,
+   "h": 97,
+   "sourceBox": [
+    360,
+    38,
+    643,
+    329
+   ],
+   "label": "brick_house_with_porch"
+  },
+  {
+   "file": "buildings_legacy_02.png",
+   "w": 84,
+   "h": 80,
+   "sourceBox": [
+    689,
+    86,
+    941,
+    325
+   ],
+   "label": "white_clapboard_house_with_porch"
+  },
+  {
+   "file": "buildings_legacy_03.png",
+   "w": 73,
+   "h": 71,
+   "sourceBox": [
+    996,
+    110,
+    1216,
+    322
+   ],
+   "label": "log_cabin"
+  },
+  {
+   "file": "buildings_legacy_04.png",
+   "w": 75,
+   "h": 101,
+   "sourceBox": [
+    684,
+    341,
+    909,
+    643
+   ],
+   "label": "small_cottage_smoking_chimney"
+  },
+  {
+   "file": "buildings_legacy_05.png",
+   "w": 73,
+   "h": 88,
+   "sourceBox": [
+    63,
+    369,
+    281,
+    634
+   ],
+   "label": "brick_house"
+  },
+  {
+   "file": "buildings_legacy_06.png",
+   "w": 87,
+   "h": 86,
+   "sourceBox": [
+    357,
+    383,
+    618,
+    640
+   ],
+   "label": "barn"
+  },
+  {
+   "file": "buildings_legacy_07.png",
+   "w": 97,
+   "h": 87,
+   "sourceBox": [
+    957,
+    398,
+    1247,
+    660
+   ],
+   "label": "brick_house_with_picket_fence"
+  }
+ ],
+ "labelNote": "Labels assigned by visual inspection of the extracted cut-outs; side-view only, not animation frames."
+}

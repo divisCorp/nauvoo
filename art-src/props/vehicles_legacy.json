@@ -1,0 +1,296 @@
+{
+ "source": "raw/vehicles_legacy_dec13.jpg",
+ "scale": 0.3333333333333333,
+ "note": "Earlier Imagine generation (Dec 13) on magenta; keyed and downscaled 3x with box filter.",
+ "items": [
+  {
+   "file": "vehicles_legacy_00.png",
+   "w": 47,
+   "h": 37,
+   "sourceBox": [
+    69,
+    49,
+    211,
+    161
+   ],
+   "label": "horse_brown"
+  },
+  {
+   "file": "vehicles_legacy_01.png",
+   "w": 46,
+   "h": 37,
+   "sourceBox": [
+    233,
+    50,
+    372,
+    161
+   ],
+   "label": "horse_brown"
+  },
+  {
+   "file": "vehicles_legacy_02.png",
+   "w": 48,
+   "h": 37,
+   "sourceBox": [
+    381,
+    50,
+    525,
+    161
+   ],
+   "label": "horse_brown"
+  },
+  {
+   "file": "vehicles_legacy_03.png",
+   "w": 48,
+   "h": 37,
+   "sourceBox": [
+    631,
+    49,
+    776,
+    161
+   ],
+   "label": "horse_white_or_grey"
+  },
+  {
+   "file": "vehicles_legacy_04.png",
+   "w": 47,
+   "h": 37,
+   "sourceBox": [
+    788,
+    49,
+    928,
+    161
+   ],
+   "label": "horse_white_or_grey"
+  },
+  {
+   "file": "vehicles_legacy_05.png",
+   "w": 48,
+   "h": 38,
+   "sourceBox": [
+    928,
+    47,
+    1073,
+    161
+   ],
+   "label": "horse_white_or_grey"
+  },
+  {
+   "file": "vehicles_legacy_06.png",
+   "w": 51,
+   "h": 38,
+   "sourceBox": [
+    1081,
+    49,
+    1233,
+    162
+   ],
+   "label": "horse_white_or_grey"
+  },
+  {
+   "file": "vehicles_legacy_07.png",
+   "w": 48,
+   "h": 38,
+   "sourceBox": [
+    68,
+    207,
+    213,
+    321
+   ],
+   "label": "horse_white_or_grey"
+  },
+  {
+   "file": "vehicles_legacy_08.png",
+   "w": 49,
+   "h": 37,
+   "sourceBox": [
+    213,
+    211,
+    361,
+    322
+   ],
+   "label": "horse_white_or_grey"
+  },
+  {
+   "file": "vehicles_legacy_09.png",
+   "w": 63,
+   "h": 36,
+   "sourceBox": [
+    366,
+    215,
+    554,
+    323
+   ],
+   "label": "horse_with_wagon"
+  },
+  {
+   "file": "vehicles_legacy_10.png",
+   "w": 91,
+   "h": 37,
+   "sourceBox": [
+    637,
+    213,
+    910,
+    324
+   ],
+   "label": "horse_pair_with_loaded_wagon"
+  },
+  {
+   "file": "vehicles_legacy_11.png",
+   "w": 107,
+   "h": 39,
+   "sourceBox": [
+    908,
+    208,
+    1229,
+    325
+   ],
+   "label": "ox_with_yoke"
+  },
+  {
+   "file": "vehicles_legacy_12.png",
+   "w": 49,
+   "h": 38,
+   "sourceBox": [
+    66,
+    367,
+    213,
+    481
+   ],
+   "label": "horse_white"
+  },
+  {
+   "file": "vehicles_legacy_13.png",
+   "w": 47,
+   "h": 38,
+   "sourceBox": [
+    235,
+    369,
+    375,
+    482
+   ],
+   "label": "horse_brown"
+  },
+  {
+   "file": "vehicles_legacy_14.png",
+   "w": 49,
+   "h": 38,
+   "sourceBox": [
+    392,
+    369,
+    538,
+    482
+   ],
+   "label": "horse_brown"
+  },
+  {
+   "file": "vehicles_legacy_15.png",
+   "w": 48,
+   "h": 37,
+   "sourceBox": [
+    685,
+    372,
+    828,
+    484
+   ],
+   "label": "horse_brown"
+  },
+  {
+   "file": "vehicles_legacy_16.png",
+   "w": 112,
+   "h": 37,
+   "sourceBox": [
+    889,
+    377,
+    1226,
+    487
+   ],
+   "label": "horse_with_cart"
+  },
+  {
+   "file": "vehicles_legacy_17.png",
+   "w": 46,
+   "h": 38,
+   "sourceBox": [
+    54,
+    547,
+    193,
+    660
+   ],
+   "label": "horse_brown"
+  },
+  {
+   "file": "vehicles_legacy_18.png",
+   "w": 46,
+   "h": 38,
+   "sourceBox": [
+    188,
+    546,
+    325,
+    661
+   ],
+   "label": "horse_brown"
+  },
+  {
+   "file": "vehicles_legacy_19.png",
+   "w": 45,
+   "h": 38,
+   "sourceBox": [
+    329,
+    546,
+    463,
+    661
+   ],
+   "label": "horse_brown"
+  },
+  {
+   "file": "vehicles_legacy_20.png",
+   "w": 43,
+   "h": 31,
+   "sourceBox": [
+    464,
+    569,
+    593,
+    661
+   ],
+   "label": "horse_brown"
+  },
+  {
+   "file": "vehicles_legacy_21.png",
+   "w": 50,
+   "h": 34,
+   "sourceBox": [
+    597,
+    559,
+    747,
+    661
+   ],
+   "label": "horse_brown"
+  },
+  {
+   "file": "vehicles_legacy_22.png",
+   "w": 51,
+   "h": 36,
+   "sourceBox": [
+    756,
+    553,
+    910,
+    661
+   ],
+   "label": "horse_brown"
+  },
+  {
+   "file": "vehicles_legacy_23.png",
+   "w": 106,
+   "h": 47,
+   "sourceBox": [
+    916,
+    526,
+    1233,
+    667
+   ],
+   "label": "covered_wagon"
+  }
+ ],
+ "labelNote": "Labels assigned by visual inspection of the extracted cut-outs; side-view only, not animation frames."
+}

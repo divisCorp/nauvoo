@@ -1,0 +1,9 @@
+{
+ "name": "player_woman",
+ "image": "portrait_player_woman.png",
+ "width": 88,
+ "height": 128,
+ "background": "transparent",
+ "source": "raw/portrait_player_woman_v1.jpg",
+ "usage": "dialogue bust; place beside dialogue text"
+}

@@ -1,0 +1,9 @@
+{
+ "name": "player_man",
+ "image": "portrait_player_man.png",
+ "width": 120,
+ "height": 128,
+ "background": "transparent",
+ "source": "raw/portrait_player_man_v1.jpg",
+ "usage": "dialogue bust; place beside dialogue text"
+}

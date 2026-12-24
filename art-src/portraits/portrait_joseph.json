@@ -1,0 +1,9 @@
+{
+ "name": "joseph",
+ "image": "portrait_joseph.png",
+ "width": 129,
+ "height": 128,
+ "background": "transparent",
+ "source": "raw/portrait_joseph_v1.jpg",
+ "usage": "dialogue bust; place beside dialogue text"
+}
