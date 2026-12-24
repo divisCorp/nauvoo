@@ -1,0 +1,195 @@
+{
+ "map": "interior_winter_quarters_cabin",
+ "image": "interior_winter_quarters_cabin.png",
+ "fullImage": "interior_winter_quarters_cabin_full.png",
+ "coordinateSpace": "pixels of the _full image (1280x720); halve all values for the 640x360 image",
+ "width": 1280,
+ "height": 720,
+ "default": "walkable",
+ "accuracy": "rough, hand-estimated from a 64px grid overlay; tune in game",
+ "blocked": [
+  {
+   "type": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 40,
+   "label": "outside (top)"
+  },
+  {
+   "type": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 180,
+   "h": 720,
+   "label": "outside (left)"
+  },
+  {
+   "type": "rect",
+   "x": 1100,
+   "y": 0,
+   "w": 180,
+   "h": 720,
+   "label": "outside (right)"
+  },
+  {
+   "type": "rect",
+   "x": 0,
+   "y": 655,
+   "w": 1280,
+   "h": 65,
+   "label": "outside (bottom)"
+  },
+  {
+   "type": "rect",
+   "x": 180,
+   "y": 40,
+   "w": 915,
+   "h": 75,
+   "label": "back log wall"
+  },
+  {
+   "type": "rect",
+   "x": 180,
+   "y": 520,
+   "w": 400,
+   "h": 135,
+   "label": "front log wall (left)"
+  },
+  {
+   "type": "rect",
+   "x": 675,
+   "y": 520,
+   "w": 425,
+   "h": 135,
+   "label": "front log wall (right)"
+  },
+  {
+   "type": "rect",
+   "x": 230,
+   "y": 55,
+   "w": 135,
+   "h": 200,
+   "label": "upper bunk"
+  },
+  {
+   "type": "rect",
+   "x": 225,
+   "y": 270,
+   "w": 145,
+   "h": 205,
+   "label": "lower bunk with quilt"
+  },
+  {
+   "type": "rect",
+   "x": 550,
+   "y": 30,
+   "w": 185,
+   "h": 165,
+   "label": "stone fireplace"
+  },
+  {
+   "type": "rect",
+   "x": 740,
+   "y": 135,
+   "w": 50,
+   "h": 55,
+   "label": "barrel by fireplace"
+  },
+  {
+   "type": "rect",
+   "x": 895,
+   "y": 60,
+   "w": 120,
+   "h": 130,
+   "label": "shelf with crocks"
+  },
+  {
+   "type": "rect",
+   "x": 520,
+   "y": 295,
+   "w": 50,
+   "h": 60,
+   "label": "stool (left)"
+  },
+  {
+   "type": "rect",
+   "x": 565,
+   "y": 255,
+   "w": 195,
+   "h": 140,
+   "label": "table"
+  },
+  {
+   "type": "rect",
+   "x": 760,
+   "y": 295,
+   "w": 50,
+   "h": 60,
+   "label": "stool (right)"
+  },
+  {
+   "type": "rect",
+   "x": 935,
+   "y": 440,
+   "w": 50,
+   "h": 65,
+   "label": "bucket"
+  },
+  {
+   "type": "rect",
+   "x": 350,
+   "y": 600,
+   "w": 60,
+   "h": 65,
+   "label": "barrel outside"
+  },
+  {
+   "type": "rect",
+   "x": 410,
+   "y": 620,
+   "w": 50,
+   "h": 50,
+   "label": "bucket outside"
+  }
+ ],
+ "zones": [
+  {
+   "name": "exit",
+   "type": "rect",
+   "x": 582,
+   "y": 525,
+   "w": 92,
+   "h": 90,
+   "note": "cabin door at bottom center"
+  },
+  {
+   "name": "fireplace",
+   "type": "rect",
+   "x": 555,
+   "y": 198,
+   "w": 180,
+   "h": 45,
+   "note": "in front of the fireplace"
+  },
+  {
+   "name": "quilt",
+   "type": "rect",
+   "x": 372,
+   "y": 330,
+   "w": 55,
+   "h": 140,
+   "note": "beside the lower bunk with the quilt"
+  },
+  {
+   "name": "table",
+   "type": "rect",
+   "x": 560,
+   "y": 398,
+   "w": 205,
+   "h": 40,
+   "note": "south side of the table"
+  }
+ ],
+ "zoneNote": "'exit' is the door/gate the player uses to leave; other zones are interaction areas the player stands in."
+}
