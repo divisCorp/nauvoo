@@ -35,6 +35,7 @@ maps/map_winter_quarters.collision.json
 maps/map_winter_quarters.png
 maps/map_winter_quarters_full.png
 nauvoo-art-batch4.zip
+nauvoo-art-batch5.zip
 nauvoo-art.zip
 portraits/portrait_brigham.json
 portraits/portrait_brigham.png
@@ -55,6 +56,7 @@ previews/batch3_sprites.png
 previews/batch3_sprites_check.png
 previews/batch4_collision.png
 previews/batch4_contact.png
+previews/batch5_contact.png
 previews/buildings_legacy_labeled.png
 previews/contact_maps.png
 previews/contact_maps_collision.png
@@ -67,6 +69,12 @@ previews/ox_check.png
 previews/props_legacy_labeled.png
 previews/props_new_labeled.png
 previews/vehicles_legacy_labeled.png
+props/bldg_mansion_house.png
+props/bldg_printing_office.png
+props/bldg_red_brick_store.png
+props/bldg_stonecutters_shed.png
+props/bldg_wq_cabin.png
+props/buildings_batch5.json
 props/buildings_legacy.json
 props/buildings_legacy_00.png
 props/buildings_legacy_01.png

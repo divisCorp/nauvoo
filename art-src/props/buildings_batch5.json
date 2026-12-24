@@ -1,0 +1,125 @@
+{
+ "scale": "pixels of the 1280x720 _full maps; halve for 640x360 maps",
+ "coordinateNote": "door x,y is the bottom-center of the door in sprite pixels (origin top-left of the sprite). doorRect is the door/opening rectangle.",
+ "background": "transparent",
+ "items": [
+  {
+   "name": "bldg_red_brick_store",
+   "file": "bldg_red_brick_store.png",
+   "width": 190,
+   "height": 233,
+   "description": "Joseph Smith's Red Brick Store, two-story red brick, sign 'RED BRICK STORE'",
+   "door": {
+    "x": 88,
+    "y": 230
+   },
+   "doorRect": {
+    "x": 78,
+    "y": 183,
+    "w": 21,
+    "h": 36
+   },
+   "anchor": {
+    "x": 0.4632,
+    "y": 1.0,
+    "note": "suggested sprite origin: bottom-center of the door/footprint"
+   },
+   "note": "Door bottom-center at the front edge of the stone step."
+  },
+  {
+   "name": "bldg_printing_office",
+   "file": "bldg_printing_office.png",
+   "width": 170,
+   "height": 238,
+   "description": "Brick printing office, sign 'TIMES AND SEASONS'",
+   "door": {
+    "x": 84,
+    "y": 233
+   },
+   "doorRect": {
+    "x": 69,
+    "y": 178,
+    "w": 30,
+    "h": 52
+   },
+   "anchor": {
+    "x": 0.4941,
+    "y": 1.0,
+    "note": "suggested sprite origin: bottom-center of the door/footprint"
+   },
+   "note": "Door bottom-center at the front edge of the step."
+  },
+  {
+   "name": "bldg_mansion_house",
+   "file": "bldg_mansion_house.png",
+   "width": 220,
+   "height": 232,
+   "description": "Mansion House, white-painted two-story frame house with a wing on the right",
+   "door": {
+    "x": 90,
+    "y": 229
+   },
+   "doorRect": {
+    "x": 79,
+    "y": 164,
+    "w": 22,
+    "h": 40
+   },
+   "anchor": {
+    "x": 0.4091,
+    "y": 1.0,
+    "note": "suggested sprite origin: bottom-center of the door/footprint"
+   },
+   "note": "Door bottom-center at the bottom of the front steps."
+  },
+  {
+   "name": "bldg_stonecutters_shed",
+   "file": "bldg_stonecutters_shed.png",
+   "width": 200,
+   "height": 156,
+   "description": "Open-sided timber stonecutters' shed with limestone blocks",
+   "door": {
+    "x": 88,
+    "y": 152
+   },
+   "doorRect": {
+    "x": 50,
+    "y": 60,
+    "w": 75,
+    "h": 92
+   },
+   "anchor": {
+    "x": 0.44,
+    "y": 1.0,
+    "note": "suggested sprite origin: bottom-center of the door/footprint"
+   },
+   "note": "No door: the shed is open-sided. Point is the middle of the open front edge; the rect is the open front bay the player can walk into."
+  },
+  {
+   "name": "bldg_wq_cabin",
+   "file": "bldg_wq_cabin.png",
+   "width": 160,
+   "height": 200,
+   "description": "Winter Quarters log cabin with snow on the roof",
+   "door": {
+    "x": 51,
+    "y": 193
+   },
+   "doorRect": {
+    "x": 40,
+    "y": 143,
+    "w": 23,
+    "h": 44
+   },
+   "anchor": {
+    "x": 0.3187,
+    "y": 1.0,
+    "note": "suggested sprite origin: bottom-center of the door/footprint"
+   },
+   "note": "Door bottom-center at the front edge of the step."
+  }
+ ],
+ "skipped": {
+  "npc_shopkeeper_counter": "Skipped: existing sprites/npc_shopkeeper.png (4x4 walk sheet, apron) already works as the store shopkeeper."
+ }
+}
