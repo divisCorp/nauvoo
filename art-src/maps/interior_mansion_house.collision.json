@@ -1,0 +1,179 @@
+{
+ "map": "interior_mansion_house",
+ "image": "interior_mansion_house.png",
+ "fullImage": "interior_mansion_house_full.png",
+ "coordinateSpace": "pixels of the _full image (1280x720); halve all values for the 640x360 image",
+ "width": 1280,
+ "height": 720,
+ "default": "walkable",
+ "accuracy": "rough, hand-estimated from a 64px grid overlay; tune in game",
+ "blocked": [
+  {
+   "type": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 45,
+   "h": 720,
+   "label": "left wall"
+  },
+  {
+   "type": "rect",
+   "x": 1215,
+   "y": 0,
+   "w": 65,
+   "h": 720,
+   "label": "right wall"
+  },
+  {
+   "type": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 45,
+   "label": "back wall"
+  },
+  {
+   "type": "rect",
+   "x": 0,
+   "y": 655,
+   "w": 548,
+   "h": 65,
+   "label": "front wall / outside"
+  },
+  {
+   "type": "rect",
+   "x": 672,
+   "y": 655,
+   "w": 608,
+   "h": 65,
+   "label": "front wall / outside"
+  },
+  {
+   "type": "rect",
+   "x": 395,
+   "y": 25,
+   "w": 210,
+   "h": 185,
+   "label": "brick fireplace and hearth"
+  },
+  {
+   "type": "rect",
+   "x": 695,
+   "y": 115,
+   "w": 140,
+   "h": 85,
+   "label": "sideboard"
+  },
+  {
+   "type": "rect",
+   "x": 935,
+   "y": 55,
+   "w": 300,
+   "h": 420,
+   "label": "staircase and banister"
+  },
+  {
+   "type": "rect",
+   "x": 60,
+   "y": 290,
+   "w": 50,
+   "h": 130,
+   "label": "side table (left wall)"
+  },
+  {
+   "type": "rect",
+   "x": 50,
+   "y": 465,
+   "w": 115,
+   "h": 85,
+   "label": "side table with vase (left wall)"
+  },
+  {
+   "type": "rect",
+   "x": 435,
+   "y": 315,
+   "w": 205,
+   "h": 150,
+   "label": "parlor table with candle"
+  },
+  {
+   "type": "rect",
+   "x": 380,
+   "y": 330,
+   "w": 50,
+   "h": 100,
+   "label": "chair (left of table)"
+  },
+  {
+   "type": "rect",
+   "x": 640,
+   "y": 330,
+   "w": 50,
+   "h": 110,
+   "label": "chair (right of table)"
+  },
+  {
+   "type": "rect",
+   "x": 495,
+   "y": 275,
+   "w": 45,
+   "h": 45,
+   "label": "chair (top)"
+  },
+  {
+   "type": "rect",
+   "x": 490,
+   "y": 460,
+   "w": 50,
+   "h": 50,
+   "label": "chair (bottom)"
+  },
+  {
+   "type": "rect",
+   "x": 690,
+   "y": 215,
+   "w": 85,
+   "h": 125,
+   "label": "rocking chair"
+  }
+ ],
+ "zones": [
+  {
+   "name": "exit",
+   "type": "rect",
+   "x": 550,
+   "y": 650,
+   "w": 120,
+   "h": 70,
+   "note": "front door at bottom center"
+  },
+  {
+   "name": "table",
+   "type": "rect",
+   "x": 420,
+   "y": 510,
+   "w": 230,
+   "h": 50,
+   "note": "south side of the parlor table"
+  },
+  {
+   "name": "fireplace",
+   "type": "rect",
+   "x": 400,
+   "y": 212,
+   "w": 200,
+   "h": 40,
+   "note": "in front of the hearth"
+  },
+  {
+   "name": "stairs",
+   "type": "rect",
+   "x": 880,
+   "y": 300,
+   "w": 55,
+   "h": 160,
+   "note": "foot of the stairs (optional upstairs transition)"
+  }
+ ],
+ "zoneNote": "'exit' is the door/gate the player uses to leave; other zones are interaction areas the player stands in."
+}

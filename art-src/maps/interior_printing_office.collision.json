@@ -1,0 +1,220 @@
+{
+ "map": "interior_printing_office",
+ "image": "interior_printing_office.png",
+ "fullImage": "interior_printing_office_full.png",
+ "coordinateSpace": "pixels of the _full image (1280x720); halve all values for the 640x360 image",
+ "width": 1280,
+ "height": 720,
+ "default": "walkable",
+ "accuracy": "rough, hand-estimated from a 64px grid overlay; tune in game",
+ "blocked": [
+  {
+   "type": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 60,
+   "h": 720,
+   "label": "left wall"
+  },
+  {
+   "type": "rect",
+   "x": 1215,
+   "y": 0,
+   "w": 65,
+   "h": 720,
+   "label": "right wall"
+  },
+  {
+   "type": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 50,
+   "label": "back wall"
+  },
+  {
+   "type": "rect",
+   "x": 0,
+   "y": 605,
+   "w": 570,
+   "h": 115,
+   "label": "front wall / outside"
+  },
+  {
+   "type": "rect",
+   "x": 705,
+   "y": 605,
+   "w": 575,
+   "h": 115,
+   "label": "front wall / outside"
+  },
+  {
+   "type": "rect",
+   "x": 75,
+   "y": 70,
+   "w": 115,
+   "h": 145,
+   "label": "type cabinet (left)"
+  },
+  {
+   "type": "rect",
+   "x": 290,
+   "y": 95,
+   "w": 50,
+   "h": 110,
+   "label": "type stand"
+  },
+  {
+   "type": "rect",
+   "x": 350,
+   "y": 55,
+   "w": 230,
+   "h": 155,
+   "label": "type cases (left)"
+  },
+  {
+   "type": "rect",
+   "x": 585,
+   "y": 90,
+   "w": 60,
+   "h": 85,
+   "label": "small cabinet"
+  },
+  {
+   "type": "rect",
+   "x": 700,
+   "y": 60,
+   "w": 245,
+   "h": 150,
+   "label": "type cases (right)"
+  },
+  {
+   "type": "rect",
+   "x": 950,
+   "y": 110,
+   "w": 55,
+   "h": 85,
+   "label": "type stand"
+  },
+  {
+   "type": "rect",
+   "x": 1095,
+   "y": 100,
+   "w": 105,
+   "h": 105,
+   "label": "cabinet (right)"
+  },
+  {
+   "type": "rect",
+   "x": 175,
+   "y": 245,
+   "w": 195,
+   "h": 145,
+   "label": "table with paper stacks and ink slab (left)"
+  },
+  {
+   "type": "rect",
+   "x": 905,
+   "y": 245,
+   "w": 160,
+   "h": 140,
+   "label": "ink stone table (right)"
+  },
+  {
+   "type": "rect",
+   "x": 1065,
+   "y": 240,
+   "w": 170,
+   "h": 150,
+   "label": "table with paper stacks (right)"
+  },
+  {
+   "type": "rect",
+   "x": 495,
+   "y": 175,
+   "w": 300,
+   "h": 320,
+   "label": "hand printing press"
+  },
+  {
+   "type": "rect",
+   "x": 145,
+   "y": 465,
+   "w": 220,
+   "h": 140,
+   "label": "table with newspaper stacks (left)"
+  },
+  {
+   "type": "rect",
+   "x": 55,
+   "y": 410,
+   "w": 60,
+   "h": 140,
+   "label": "type rack (left wall)"
+  },
+  {
+   "type": "rect",
+   "x": 930,
+   "y": 475,
+   "w": 305,
+   "h": 130,
+   "label": "table with newspaper stacks (right)"
+  },
+  {
+   "type": "rect",
+   "x": 1180,
+   "y": 400,
+   "w": 55,
+   "h": 130,
+   "label": "type rack (right wall)"
+  }
+ ],
+ "zones": [
+  {
+   "name": "exit",
+   "type": "rect",
+   "x": 572,
+   "y": 610,
+   "w": 132,
+   "h": 80,
+   "note": "front door at bottom center"
+  },
+  {
+   "name": "press",
+   "type": "rect",
+   "x": 500,
+   "y": 500,
+   "w": 290,
+   "h": 55,
+   "note": "in front of the press bed"
+  },
+  {
+   "name": "press_side",
+   "type": "rect",
+   "x": 440,
+   "y": 300,
+   "w": 55,
+   "h": 180,
+   "note": "left side of the press (lever)"
+  },
+  {
+   "name": "paper_stack",
+   "type": "rect",
+   "x": 145,
+   "y": 440,
+   "w": 220,
+   "h": 25,
+   "note": "just above the lower-left table of newspaper stacks"
+  },
+  {
+   "name": "paper_stack_right",
+   "type": "rect",
+   "x": 935,
+   "y": 450,
+   "w": 300,
+   "h": 25,
+   "note": "just above the lower-right table of newspaper stacks"
+  }
+ ],
+ "zoneNote": "'exit' is the door/gate the player uses to leave; other zones are interaction areas the player stands in."
+}
