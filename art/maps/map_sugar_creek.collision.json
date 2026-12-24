@@ -1,0 +1,383 @@
+{
+ "map": "map_sugar_creek",
+ "image": "map_sugar_creek.png",
+ "fullImage": "map_sugar_creek_full.png",
+ "coordinateSpace": "pixels of the _full image (1280x720); halve all values for the 640x360 image",
+ "width": 1280,
+ "height": 720,
+ "default": "walkable",
+ "accuracy": "rough, hand-estimated from a 128px grid overlay; tune in game",
+ "blocked": [
+  {
+   "type": "polygon",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     330,
+     0
+    ],
+    [
+     300,
+     60
+    ],
+    [
+     150,
+     90
+    ],
+    [
+     0,
+     120
+    ]
+   ],
+   "label": "frozen creek (upper left)"
+  },
+  {
+   "type": "polygon",
+   "points": [
+    [
+     170,
+     110
+    ],
+    [
+     300,
+     120
+    ],
+    [
+     380,
+     190
+    ],
+    [
+     330,
+     260
+    ],
+    [
+     200,
+     230
+    ]
+   ],
+   "label": "frozen creek"
+  },
+  {
+   "type": "polygon",
+   "points": [
+    [
+     0,
+     640
+    ],
+    [
+     120,
+     600
+    ],
+    [
+     200,
+     660
+    ],
+    [
+     150,
+     720
+    ],
+    [
+     0,
+     720
+    ]
+   ],
+   "label": "frozen creek (lower left)"
+  },
+  {
+   "type": "polygon",
+   "points": [
+    [
+     1000,
+     60
+    ],
+    [
+     1120,
+     110
+    ],
+    [
+     1280,
+     150
+    ],
+    [
+     1280,
+     330
+    ],
+    [
+     1180,
+     300
+    ],
+    [
+     1060,
+     220
+    ],
+    [
+     980,
+     140
+    ]
+   ],
+   "label": "frozen creek (right)"
+  },
+  {
+   "type": "rect",
+   "x": 300,
+   "y": 50,
+   "w": 90,
+   "h": 70,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 390,
+   "y": 20,
+   "w": 120,
+   "h": 90,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 520,
+   "y": 60,
+   "w": 110,
+   "h": 80,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 640,
+   "y": 10,
+   "w": 60,
+   "h": 70,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 830,
+   "y": 70,
+   "w": 120,
+   "h": 100,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 950,
+   "y": 90,
+   "w": 110,
+   "h": 90,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 60,
+   "y": 240,
+   "w": 130,
+   "h": 100,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 220,
+   "y": 240,
+   "w": 140,
+   "h": 110,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 95,
+   "y": 330,
+   "w": 150,
+   "h": 110,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 255,
+   "y": 360,
+   "w": 150,
+   "h": 110,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 905,
+   "y": 300,
+   "w": 130,
+   "h": 110,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 1030,
+   "y": 300,
+   "w": 130,
+   "h": 110,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 1090,
+   "y": 230,
+   "w": 150,
+   "h": 120,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 60,
+   "y": 470,
+   "w": 150,
+   "h": 120,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 250,
+   "y": 480,
+   "w": 140,
+   "h": 110,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 880,
+   "y": 440,
+   "w": 130,
+   "h": 110,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 1000,
+   "y": 410,
+   "w": 140,
+   "h": 130,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 1110,
+   "y": 420,
+   "w": 140,
+   "h": 120,
+   "label": "tent"
+  },
+  {
+   "type": "rect",
+   "x": 350,
+   "y": 0,
+   "w": 70,
+   "h": 40,
+   "label": "covered wagon"
+  },
+  {
+   "type": "rect",
+   "x": 420,
+   "y": 140,
+   "w": 90,
+   "h": 80,
+   "label": "covered wagon"
+  },
+  {
+   "type": "rect",
+   "x": 575,
+   "y": 230,
+   "w": 100,
+   "h": 100,
+   "label": "covered wagon"
+  },
+  {
+   "type": "rect",
+   "x": 420,
+   "y": 330,
+   "w": 90,
+   "h": 90,
+   "label": "covered wagon"
+  },
+  {
+   "type": "rect",
+   "x": 660,
+   "y": 460,
+   "w": 100,
+   "h": 100,
+   "label": "covered wagon"
+  },
+  {
+   "type": "rect",
+   "x": 600,
+   "y": 620,
+   "w": 90,
+   "h": 60,
+   "label": "covered wagon"
+  },
+  {
+   "type": "rect",
+   "x": 270,
+   "y": 190,
+   "w": 30,
+   "h": 30,
+   "label": "campfire"
+  },
+  {
+   "type": "rect",
+   "x": 690,
+   "y": 190,
+   "w": 30,
+   "h": 30,
+   "label": "campfire"
+  },
+  {
+   "type": "rect",
+   "x": 385,
+   "y": 440,
+   "w": 30,
+   "h": 30,
+   "label": "campfire"
+  },
+  {
+   "type": "rect",
+   "x": 605,
+   "y": 450,
+   "w": 30,
+   "h": 30,
+   "label": "campfire"
+  },
+  {
+   "type": "rect",
+   "x": 795,
+   "y": 410,
+   "w": 30,
+   "h": 30,
+   "label": "campfire"
+  },
+  {
+   "type": "rect",
+   "x": 875,
+   "y": 670,
+   "w": 30,
+   "h": 30,
+   "label": "campfire"
+  },
+  {
+   "type": "rect",
+   "x": 600,
+   "y": 610,
+   "w": 95,
+   "h": 50,
+   "label": "small wagon/cart"
+  }
+ ],
+ "walkableNotes": "Open snowy camp ground and wagon tracks between tents. Creek crossings: the frozen creek is blocked except where tracks cross it (around x~150-230 upper area) - adjust to taste.",
+ "exits": [
+  {
+   "edge": "bottom",
+   "x": 600,
+   "y": 710,
+   "w": 80,
+   "h": 10,
+   "to": "trail west"
+  }
+ ]
+}
