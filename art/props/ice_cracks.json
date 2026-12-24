@@ -1,0 +1,74 @@
+{
+ "image": "ice_cracks.webp",
+ "source": "raw/ice_cracks_v1.jpg",
+ "frameWidth": 78,
+ "frameHeight": 90,
+ "columns": 4,
+ "rows": 1,
+ "frames": [
+  {
+   "index": 0,
+   "label": "thin",
+   "x": 0,
+   "y": 0,
+   "w": 78,
+   "h": 90,
+   "file": "ice_cracks/ice_crack_thin.png",
+   "content": {
+    "x": 6,
+    "y": 6,
+    "w": 66,
+    "h": 87
+   }
+  },
+  {
+   "index": 1,
+   "label": "medium",
+   "x": 78,
+   "y": 0,
+   "w": 78,
+   "h": 90,
+   "file": "ice_cracks/ice_crack_medium.png",
+   "content": {
+    "x": 5,
+    "y": 5,
+    "w": 68,
+    "h": 89
+   }
+  },
+  {
+   "index": 2,
+   "label": "wide",
+   "x": 156,
+   "y": 0,
+   "w": 78,
+   "h": 90,
+   "file": "ice_cracks/ice_crack_wide.png",
+   "content": {
+    "x": 4,
+    "y": 3,
+    "w": 69,
+    "h": 93
+   }
+  },
+  {
+   "index": 3,
+   "label": "broken",
+   "x": 234,
+   "y": 0,
+   "w": 78,
+   "h": 90,
+   "file": "ice_cracks/ice_crack_broken.png",
+   "content": {
+    "x": 2,
+    "y": 2,
+    "w": 74,
+    "h": 96
+   }
+  }
+ ],
+ "usage": "Crack overlays to draw on top of frozen river / snow-ice tiles; frames progress thin -> medium -> wide -> broken. Transparent background. Dark navy crack lines with pale icy edges; 'wide' and 'broken' also show dark blue open water in the gaps. Semi-transparent pixels (alpha 150) are the pale edges.",
+ "processing": "Crack lines and open water extracted from the generated cracked-ice patches (ice surface removed), floe rim excluded.",
+ "scale": 0.3392226148409894,
+ "note": "Bottom dotted rim cropped from each frame."
+}

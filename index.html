@@ -83,6 +83,50 @@
         padding: 8px 12px;
         font-family: inherit;
       }
+      #load {
+        position: fixed;
+        inset: 0;
+        z-index: 30;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #1a140f;
+        color: #f6edd8;
+        font-family: ui-monospace, monospace;
+        text-align: center;
+        padding: 24px;
+      }
+      #load[hidden] {
+        display: none;
+      }
+      #load .panel {
+        width: min(280px, 86vw);
+      }
+      #load strong {
+        display: block;
+        color: #f0c14a;
+        letter-spacing: 0.08em;
+        margin-bottom: 12px;
+      }
+      #load .track {
+        height: 10px;
+        border: 2px solid #c6a15a;
+        background: #2a1a10;
+        border-radius: 6px;
+        overflow: hidden;
+      }
+      #load-fill {
+        display: block;
+        height: 100%;
+        width: 4%;
+        background: #f0c14a;
+      }
+      #load-tip {
+        margin: 12px 0 0;
+        color: #f3e6c4;
+        font-size: 13px;
+        line-height: 1.4;
+      }
       canvas {
         image-rendering: pixelated;
         image-rendering: crisp-edges;
@@ -120,7 +164,7 @@
         }
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-2UzdAHvh.js"></script>
+    <script type="module" crossorigin src="./assets/index-CR31SY8T.js"></script>
   </head>
   <body>
     <div id="safe-probe"></div>
@@ -131,11 +175,18 @@
         The road is meant for two thumbs.
       </div>
     </div>
+    <div id="load">
+      <div class="panel">
+        <strong id="load-label">OPENING THE ROAD</strong>
+        <div class="track"><i id="load-fill"></i></div>
+        <p id="load-tip">Keep to the wagon tracks on the ice.</p>
+      </div>
+    </div>
     <div id="game"></div>
     <button id="fs" type="button" aria-label="Full screen"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="#f6edd8" d="M1 1h5v2H3v3H1zm9 0h5v5h-2V3h-3zM1 10h2v3h3v2H1zm12 3v-3h2v5h-5v-2z"/></svg></button>
     <div id="install">
-      <strong>Full screen on iPhone</strong><br />
-      Tap Share, then Add to Home Screen. Open Nauvoo from the icon and it fills the phone, sideways.
+      <strong>Add Nauvoo to the home screen</strong><br />
+      On iPhone, tap Share, then Add to Home Screen. On Android, use the browser menu and Install app. Open it from the icon and it fills the phone.
       <br />
       <button id="install-ok" type="button">Got it</button>
     </div>
@@ -169,9 +220,25 @@
       });
       document.addEventListener("fullscreenchange", hideFs);
       hideFs();
-      if (ios && !standalone && !localStorage.getItem("nauvoo-install-hint")) {
+      let deferredInstall = null;
+      window.addEventListener("beforeinstallprompt", (event) => {
+        event.preventDefault();
+        deferredInstall = event;
+      });
+      window.__nauvooInstall = () => {
+        if (deferredInstall) {
+          deferredInstall.prompt();
+          deferredInstall = null;
+          return;
+        }
         if (install) install.style.display = "block";
+      };
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("./sw.js").catch(() => undefined);
+        });
       }
+      if (install) install.style.display = "none";
       document.getElementById("install-ok")?.addEventListener("click", () => {
         localStorage.setItem("nauvoo-install-hint", "1");
         if (install) install.style.display = "none";

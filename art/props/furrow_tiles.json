@@ -1,0 +1,47 @@
+{
+ "image": "furrow_tiles.png",
+ "source": "raw/furrow_tiles_v1.jpg",
+ "tileWidth": 32,
+ "tileHeight": 32,
+ "columns": 4,
+ "rows": 1,
+ "tiles": [
+  {
+   "index": 0,
+   "label": "furrow_horizontal",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "furrow_tiles/furrow_horizontal.png"
+  },
+  {
+   "index": 1,
+   "label": "furrow_vertical",
+   "x": 32,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "furrow_tiles/furrow_vertical.png"
+  },
+  {
+   "index": 2,
+   "label": "furrow_edge_grass",
+   "x": 64,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "furrow_tiles/furrow_edge_grass.png"
+  },
+  {
+   "index": 3,
+   "label": "tilled_soil_clods",
+   "x": 96,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "furrow_tiles/tilled_soil_clods.png"
+  }
+ ],
+ "note": "Opaque terrain tiles for plowed ground. Edges are approximately tileable (generated tiles, seams softened only by downscale); check seams in game. 2x version: furrow_tiles_2x.png (64px tiles)."
+}
